@@ -1,0 +1,5 @@
+$env:ASPNETCORE_ENVIRONMENT='Development'
+Add-Migration Initial_App -Context AppDbContext -OutputDir Persistence/App/Migrations
+Add-Migration Initial_Scrape -Context ScrapeDbContext -OutputDir Persistence/Scrape/Migrations
+Update-Database -Context AppDbContext
+Update-Database -Context ScrapeDbContext

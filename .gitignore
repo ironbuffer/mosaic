@@ -1,0 +1,98 @@
+# ---------- Build output ----------
+[Bb]in/
+[Oo]bj/
+[Oo]ut/
+[Ll]og/
+[Ll]ogs/
+*.binlog
+*.tlog
+*.pdb
+*.dll
+*.exe
+!**/wwwroot/**/*.dll
+!**/wwwroot/**/*.exe
+
+# ---------- Visual Studio ----------
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+*.userprefs
+*.vsidx
+*.lock.json
+*.nuget.props
+*.nuget.targets
+
+# ---------- Rider / VS Code ----------
+.idea/
+.vscode/
+*.swp
+
+# ---------- Test results ----------
+[Tt]est[Rr]esult*/
+[Bb]uild[Ll]og.*
+*.coverage
+*.coveragexml
+coverage*.json
+coverage*.xml
+coverage*.info
+TestResults/
+artifacts/
+
+# ---------- NuGet ----------
+*.nupkg
+*.snupkg
+.nuget/
+packages/
+!**/packages/build/
+project.lock.json
+project.fragment.lock.json
+
+# ---------- ASP.NET ----------
+PublishProfiles/
+*.[Pp]ublish.xml
+*.azurePubxml
+*.pubxml
+*.pubxml.user
+*.publishproj
+
+# ---------- EF Core ----------
+# Keep migrations source; ignore generated scripts/bundles
+*.efbundle
+*.efbundle.exe
+ef-bundle/
+
+# ---------- Local secrets / config ----------
+*.user
+appsettings.Local.json
+appsettings.*.Local.json
+secrets.json
+.env
+.env.*
+!.env.example
+
+# ---------- OS / misc ----------
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+.DS_Store
+*.bak
+*.tmp
+*.orig
+*.rej
+
+# ---------- Docker ----------
+**/docker-compose.override.yml
+docker-data/
+
+# ---------- Tooling ----------
+.tools/
+node_modules/
+*.tsbuildinfo
+
+# ---------- Logs / runtime artifacts ----------
+*.log
+logs/
+serilog-*.log
+hangfire-*.log
